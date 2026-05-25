@@ -1,0 +1,17 @@
+# Залежності
+node_modules/
+
+# Скомпільований код (те, що згенерував TypeScript)
+dist/
+build/
+
+# Логи помилок npm
+npm-debug.log*
+yarn-error.log*
+
+# Системні файли macOS та Windows
+.DS_Store
+Thumbs.db
+
+# Файли середовища (паролі, ключі API)
+.env

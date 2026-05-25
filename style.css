@@ -49,6 +49,9 @@ body {
   justify-content: right;
   margin-right: 10px;
 }
+.is2 button {
+  border: none;
+}
 .input-text {
   position: relative;
   font-size: 1.6rem;
@@ -118,6 +121,8 @@ input {
   padding-right: 10px;
 }
 .delete-list {
+  background-color: inherit;
+  border: none;
   padding-top: 10px;
   font-size: 26px !important;
 }
